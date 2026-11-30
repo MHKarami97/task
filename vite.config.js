@@ -31,7 +31,9 @@ function pwaAndStaticFilesPlugin() {
         'CNAME',
         'offline.html',
         'manifest.json',
-        'assetlinks.json'
+        'assetlinks.json',
+        'robots.txt',
+        'sitemap.xml'
       ];
       for (const file of filesToCopy) {
         const src = path.resolve(__dirname, file);

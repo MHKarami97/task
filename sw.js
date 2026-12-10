@@ -1,6 +1,6 @@
 class ServiceWorkerManager {
   constructor() {
-    this.CACHE_VERSION = "1796020300642";
+    this.CACHE_VERSION = "1796913699842";
     this.CACHE_NAME = `task-v${this.CACHE_VERSION}`;
     this.OFFLINE_PAGE = "/offline.html";
 
